@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Kartu Mahasiswa UNY',
+      title: 'Kartu Mahasiswa UEU',
       home: Scaffold(
         // Latar belakang warna pastel
         backgroundColor: const Color(0xFFE8F1F5),
